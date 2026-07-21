@@ -154,7 +154,7 @@ function App() {
     <>
       <header>
         <div className="header-content">
-          <div className="logo">LevaComigo</div>
+        <div className="logo">LevaComigo</div>
 
           <div className={`status ${online ? "" : "offline"}`}>
             <span className="status-dot"></span>
